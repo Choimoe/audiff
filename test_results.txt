@@ -1,0 +1,692 @@
+Starting Tests...
+
+Comparing: example_mp3_44100hz_256kbs.mp3 vs 
+example_wav_44100hz_1411kbs.wav
+Segments: 1 (Match: 1, Diff: 0)
+
+Comparing: example_mp3_44100hz_256kbs.mp3 vs 
+example_mp3_speed_1.25x.mp3
+Segments: 1 (Match: 0, Diff: 1)
+  [0.00-130.09] MODIFIED {'speed_ratio': 
+1.251656712721788}
+
+Comparing: example_mp3_44100hz_256kbs.mp3 vs 
+example_mp3_trim_10s_30s.mp3
+Segments: 32 (Match: 24, Diff: 8)
+  [0.00-6.80] DELETE {}
+  [6.90-8.00] DELETE {}
+  [8.10-9.80] DELETE {}
+  [9.80-11.00] MODIFIED {'speed_ratio': 
+1.9270319821790405}
+  [39.10-40.30] MODIFIED {'speed_ratio': 
+1.9270319821790374}
+  [40.30-56.80] DELETE {}
+  [56.90-73.90] DELETE {}
+  [74.00-130.09] DELETE {}
+
+Comparing: example_mp3_44100hz_256kbs.mp3 vs 
+example_aac_44100hz_256kbs.m4a
+Segments: 1 (Match: 1, Diff: 0)
+
+Comparing: example_wav_44100hz_1411kbs.wav 
+vs example_flac_44100hz_lossless.flac
+Segments: 1 (Match: 1, Diff: 0)
+
+Comparing: example_mp3_44100hz_256kbs.mp3 
+vs example_opus_48000hz_156kbs.opus
+Segments: 2 (Match: 1, Diff: 1)
+  [128.70-130.09] MODIFIED 
+{'loudness_diff': -4.339153252705652}
+
+Comparing: example_mp3_44100hz_256kbs.mp3 
+vs example_vorbis_44100hz_q6.ogg
+Segments: 3 (Match: 3, Diff: 0)
+
+Comparing: example_mp3_44100hz_256kbs.mp3 
+vs example_mp3_speed_0.8x.mp3
+Segments: 103 (Match: 1, Diff: 102)
+  [0.00-1.30] MODIFIED {'speed_ratio': 
+0.7936182604726795}
+  [1.00-4.30] MODIFIED {'speed_ratio': 
+0.7972942324382541, 'loudness_diff': 
+0.3277249063764308}
+  [3.40-5.30] MODIFIED {'speed_ratio': 
+0.7938271604938271}
+  [4.20-5.90] MODIFIED {'speed_ratio': 
+0.8166666666666667}
+  [4.70-7.30] MODIFIED {'speed_ratio': 0.8}
+  [5.80-8.30] MODIFIED {'speed_ratio': 
+0.788888888888889}
+  [6.60-9.30] MODIFIED {'speed_ratio': 
+0.805860805860806}
+  [7.40-10.30] MODIFIED {'speed_ratio': 
+0.7941043083900228}
+  [8.20-12.30] MODIFIED {'speed_ratio': 
+0.8048273244781784}
+  [9.80-13.30] MODIFIED {'speed_ratio': 
+0.8000000000000002}
+  [10.60-14.30] MODIFIED {'speed_ratio': 
+0.7940035273368607}
+  [11.40-15.80] MODIFIED {'speed_ratio': 
+0.8033026007981285}
+  [12.60-16.40] MODIFIED {'speed_ratio': 
+0.8000000000000004}
+  [13.10-17.30] MODIFIED {'speed_ratio': 
+0.8138719512195123}
+  [13.80-18.30] MODIFIED {'speed_ratio': 
+0.7939393939393942}
+  [14.60-20.30] MODIFIED {'speed_ratio': 
+0.7991596638655463, 'loudness_diff': 
+-3.0659649996530405}
+  [16.20-21.30] MODIFIED {'speed_ratio': 
+0.7930370370370369}
+  [17.00-22.30] MODIFIED {'speed_ratio': 
+0.8}
+  [17.80-25.30] MODIFIED {'speed_ratio': 
+0.8053096416707615}
+  [20.20-27.30] MODIFIED {'speed_ratio': 
+0.7999999999999999}
+  [21.80-29.30] MODIFIED {'speed_ratio': 
+0.8006359300476946, 'loudness_diff': 
+-1.0626129150390566}
+  [23.40-30.80] MODIFIED {'speed_ratio': 
+0.7905110200033648}
+  [24.60-33.30] MODIFIED {'speed_ratio': 
+0.8007099542071526}
+  [26.60-34.30] MODIFIED {'speed_ratio': 
+0.7938178780284045, 'loudness_diff': 
+-0.9877252578735387}
+  [27.40-38.30] MODIFIED {'speed_ratio': 
+0.8051232913405525}
+  [30.60-40.30] MODIFIED {'speed_ratio': 
+0.7999999999999999}
+  [32.20-41.30] MODIFIED {'speed_ratio': 
+0.7928395061728398}
+  [33.00-41.90] MODIFIED {'speed_ratio': 
+0.8166666666666669}
+  [33.50-45.30] MODIFIED {'speed_ratio': 
+0.8003595858960603}
+  [36.20-46.20] MODIFIED {'speed_ratio': 
+0.7928556397306402}
+  [36.90-49.30] MODIFIED {'speed_ratio': 
+0.8057188019281241}
+  [39.40-49.90] MODIFIED {'speed_ratio': 
+0.8083333333333335}
+  [39.90-50.90] MODIFIED {'speed_ratio': 
+0.8088515120625214}
+  [40.70-51.80] MODIFIED {'speed_ratio': 
+0.792840909090909}
+  [41.40-53.30] MODIFIED {'speed_ratio': 
+0.7976326082481301}
+  [42.60-53.90] MODIFIED {'speed_ratio': 
+0.8083333333333328}
+  [43.10-55.80] MODIFIED {'speed_ratio': 
+0.8009859005859162}
+  [44.60-57.30] MODIFIED {'speed_ratio': 
+0.7979688344442445}
+  [45.80-58.30] MODIFIED {'speed_ratio': 
+0.7927718040621266}
+  [46.60-59.80] MODIFIED {'speed_ratio': 
+0.8045096887844979}
+  [47.80-65.30] MODIFIED {'speed_ratio': 
+0.8015795427762973}
+  [52.20-69.30] MODIFIED {'speed_ratio': 
+0.801525565643185}
+  [55.40-71.90] MODIFIED {'speed_ratio': 
+0.8041684109549546}
+  [57.50-73.30] MODIFIED {'speed_ratio': 
+0.7934702197305753}
+  [58.60-77.30] MODIFIED {'speed_ratio': 
+0.7970026282456416}
+  [61.80-78.30] MODIFIED {'speed_ratio': 
+0.7937282229965156}
+  [62.60-81.30] MODIFIED {'speed_ratio': 
+0.8064471479464146}
+  [65.00-82.30] MODIFIED {'speed_ratio': 
+0.7927217915590016}
+  [65.80-84.30] MODIFIED {'speed_ratio': 
+0.806416121927032}
+  [67.40-85.30] MODIFIED {'speed_ratio': 
+0.8000000000000002}
+  [68.20-86.30] MODIFIED {'speed_ratio': 
+0.7937213403880073}
+  [69.00-87.30] MODIFIED {'speed_ratio': 
+0.7997557997557998}
+  [69.80-89.30] MODIFIED {'speed_ratio': 
+0.8061808110659029, 'loudness_diff': 
+0.44330752724099404}
+  [71.40-90.30] MODIFIED {'speed_ratio': 
+0.7929472025216713}
+  [72.20-91.30] MODIFIED {'speed_ratio': 
+0.8000000000000002}
+  [73.00-92.40] MODIFIED {'speed_ratio': 
+0.8123445595854921}
+  [73.90-94.30] MODIFIED {'speed_ratio': 
+0.7953585662301654}
+  [75.40-96.40] MODIFIED {'speed_ratio': 
+0.8014388876230981}
+  [77.10-97.30] MODIFIED {'speed_ratio': 
+0.8000000000000003}
+  [77.80-98.30] MODIFIED {'speed_ratio': 
+0.7924836601307185}
+  [78.60-100.30] MODIFIED {'speed_ratio': 
+0.8062190873979713}
+  [80.20-101.30] MODIFIED {'speed_ratio': 
+0.7926984126984135}
+  [81.00-102.30] MODIFIED {'speed_ratio': 
+0.8000000000000002}
+  [81.80-104.30] MODIFIED {'speed_ratio': 
+0.8062311321568799}
+  [83.40-105.30] MODIFIED {'speed_ratio': 
+0.7926945293917776, 'loudness_diff': 
+-0.4989807128905967}
+  [84.20-106.30] MODIFIED {'speed_ratio': 
+0.8000000000000002}
+  [85.00-108.30] MODIFIED {'speed_ratio': 
+0.7970588235294112}
+  [86.60-109.20] MODIFIED {'speed_ratio': 
+0.8000000000000002}
+  [87.30-110.30] MODIFIED {'speed_ratio': 
+0.8049999999999998}
+  [88.20-112.30] MODIFIED {'speed_ratio': 
+0.8062528009663028}
+  [89.80-114.20] MODIFIED {'speed_ratio': 
+0.7998374291131937, 'loudness_diff': 
+-0.5482433319092265}
+  [91.30-115.30] MODIFIED {'speed_ratio': 
+0.7986521219366411}
+  [92.20-116.30] MODIFIED {'speed_ratio': 
+0.8000000000000002}
+  [93.00-117.30] MODIFIED {'speed_ratio': 
+0.8000000000000002}
+  [93.80-118.30] MODIFIED {'speed_ratio': 
+0.8000000000000002}
+  [94.60-119.30] MODIFIED {'speed_ratio': 
+0.8}
+  [95.40-121.20] MODIFIED {'speed_ratio': 
+0.8061201174886058}
+  [96.90-122.30] MODIFIED {'speed_ratio': 
+0.7986476566911352}
+  [97.80-124.30] MODIFIED {'speed_ratio': 
+0.8062803577045796}
+  [99.40-125.30] MODIFIED {'speed_ratio': 
+0.7926787252368654}
+  [100.20-126.30] MODIFIED {'speed_ratio': 
+0.8000000000000002}
+  [101.00-126.90] MODIFIED {'speed_ratio': 
+0.8166666666666667}
+  [101.50-128.90] MODIFIED {'speed_ratio': 
+0.8061752074490883}
+  [103.10-131.80] MODIFIED {'speed_ratio': 
+0.797230175072345}
+  [105.40-133.30] MODIFIED {'speed_ratio': 
+0.7868356878318155}
+  [106.60-134.30] MODIFIED {'speed_ratio': 
+0.799999999999999}
+  [107.40-137.30] MODIFIED {'speed_ratio': 
+0.8039840386574618}
+  [109.80-138.30] MODIFIED {'speed_ratio': 
+0.7999999999999989}
+  [110.60-140.30] MODIFIED {'speed_ratio': 
+0.8063101215599349}
+  [112.20-141.30] MODIFIED {'speed_ratio': 
+0.7926692209450836}
+  [113.00-142.30] MODIFIED {'speed_ratio': 
+0.8000000000000002}
+  [113.80-143.80] MODIFIED {'speed_ratio': 
+0.804569076408542}
+  [115.00-144.40] MODIFIED {'speed_ratio': 
+0.8083333333333342}
+  [115.50-146.30] MODIFIED {'speed_ratio': 
+0.8013502087684998}
+  [117.00-146.90] MODIFIED {'speed_ratio': 
+0.8083333333333342}
+  [117.50-150.20] MODIFIED {'speed_ratio': 
+0.8028732229498475, 'loudness_diff': 
+-0.4116315209828429}
+  [120.10-153.30] MODIFIED {'speed_ratio': 
+0.8012721952208266}
+  [122.60-154.30] MODIFIED {'speed_ratio': 
+0.7928035630567271}
+  [123.40-156.70] MODIFIED {'speed_ratio': 
+0.8020171442530578}
+  [125.30-160.30] MODIFIED {'speed_ratio': 
+0.7943346816218427}
+  [128.20-161.20] MODIFIED {'speed_ratio': 
+0.7222222222222215, 'loudness_diff': 
+-3.442140960694143}
+  [128.70-129.50] MODIFIED {'speed_ratio': 
+0.7925976092191246, 'loudness_diff': 
+-0.7807054519654161}
+
+Comparing: example_mp3_44100hz_256kbs.mp3 
+vs 
+example_mp3_speed_0.8x_pitch_preserved.mp3
+Segments: 112 (Match: 1, Diff: 111)
+  [0.00-1.30] MODIFIED {'speed_ratio': 
+0.7887395253922899}
+  [1.00-2.20] MODIFIED {'speed_ratio': 
+0.7999999999999999}
+  [1.70-3.30] MODIFIED {'speed_ratio': 
+0.8050000000000002, 'loudness_diff': 
+-0.748822348458427}
+  [2.60-5.20] MODIFIED {'speed_ratio': 
+0.800289092341482}
+  [4.10-6.20] MODIFIED {'speed_ratio': 
+0.7885714285714285}
+  [4.90-7.30] MODIFIED {'speed_ratio': 
+0.8105900621118012, 'loudness_diff': 
+-1.5530913670857742}
+  [5.80-8.30] MODIFIED {'speed_ratio': 0.8, 
+'loudness_diff': -1.6162315368652327}
+  [6.60-9.30] MODIFIED {'speed_ratio': 
+0.8000000000000002}
+  [7.40-10.30] MODIFIED {'speed_ratio': 
+0.8000000000000002}
+  [8.20-12.30] MODIFIED {'speed_ratio': 
+0.7953830639948288}
+  [9.80-13.30] MODIFIED {'speed_ratio': 
+0.8025054466230936}
+  [10.60-14.20] MODIFIED {'speed_ratio': 0.8}
+  [11.30-15.80] MODIFIED {'speed_ratio': 
+0.8039329988193624}
+  [12.60-17.30] MODIFIED {'speed_ratio': 
+0.7984591495461062}
+  [13.80-18.30] MODIFIED {'speed_ratio': 
+0.7930976430976432}
+  [14.60-18.90] MODIFIED {'speed_ratio': 
+0.8166666666666669, 'loudness_diff': 
+-2.147584533691414}
+  [15.10-22.30] MODIFIED {'speed_ratio': 
+0.8027125609616308}
+  [17.80-24.30] MODIFIED {'speed_ratio': 0.8}
+  [19.40-25.30] MODIFIED {'speed_ratio': 
+0.7929757343550446}
+  [20.20-28.90] MODIFIED {'speed_ratio': 
+0.8076743760511521}
+  [23.10-30.80] MODIFIED {'speed_ratio': 
+0.804479058909115}
+  [24.60-32.80] MODIFIED {'speed_ratio': 
+0.7893429064533294}
+  [26.20-35.20] MODIFIED {'speed_ratio': 
+0.7975145563307929, 'loudness_diff': 
+-0.8632145820932096}
+  [28.10-36.40] MODIFIED {'speed_ratio': 
+0.8303611023123216, 'loudness_diff': 
+-1.2678562800089495}
+  [29.10-39.40] MODIFIED {'speed_ratio': 
+0.8065124237320773}
+  [31.50-40.40] MODIFIED {'speed_ratio': 
+0.8015993265993265, 'loudness_diff': 
+-1.855479812622062}
+  [32.30-41.30] MODIFIED {'speed_ratio': 
+0.7866221910112362}
+  [33.00-42.20] MODIFIED {'speed_ratio': 
+0.7923878205128205}
+  [33.70-44.30] MODIFIED {'speed_ratio': 
+0.8059567682958771, 'loudness_diff': 
+-0.8979301452636534}
+  [35.40-45.30] MODIFIED {'speed_ratio': 
+0.7882248137350178}
+  [36.20-46.20] MODIFIED {'speed_ratio': 
+0.7995580808080808}
+  [36.90-46.90] MODIFIED {'speed_ratio': 
+0.8142857142857144}
+  [37.50-48.40] MODIFIED {'speed_ratio': 
+0.8093663657849205}
+  [38.70-49.80] MODIFIED {'speed_ratio': 
+0.7877800925925927}
+  [39.80-51.80] MODIFIED {'speed_ratio': 
+0.8003954522985663, 'loudness_diff': 
+-1.8559453068357743}
+  [41.40-53.30] MODIFIED {'speed_ratio': 
+0.7909612211697106}
+  [42.60-54.30] MODIFIED {'speed_ratio': 
+0.7875205254515601}
+  [43.40-55.80] MODIFIED {'speed_ratio': 
+0.8041622652813473, 'loudness_diff': 
+-1.4118125915527546}
+  [44.60-57.30] MODIFIED {'speed_ratio': 
+0.7979688344442445}
+  [45.80-58.30] MODIFIED {'speed_ratio': 
+0.7927718040621266}
+  [46.60-59.40] MODIFIED {'speed_ratio': 
+0.8126181102362204}
+  [47.50-61.40] MODIFIED {'speed_ratio': 
+0.7999999999999999}
+  [49.10-62.40] MODIFIED {'speed_ratio': 
+0.8072390572390573}
+  [49.90-63.40] MODIFIED {'speed_ratio': 
+0.8000000000000003}
+  [50.70-65.30] MODIFIED {'speed_ratio': 
+0.7891370750333728}
+  [52.20-69.20] MODIFIED {'speed_ratio': 
+0.7997009219806079}
+  [55.30-70.10] MODIFIED {'speed_ratio': 
+0.7875850340136054, 'loudness_diff': 
+-0.3998002119345508}
+  [56.00-71.40] MODIFIED {'speed_ratio': 
+0.8162241285403049}
+  [57.10-73.30] MODIFIED {'speed_ratio': 
+0.8055626577818803}
+  [58.60-74.20] MODIFIED {'speed_ratio': 
+0.7853225806451619}
+  [59.30-75.30] MODIFIED {'speed_ratio': 
+0.8049999999999997}
+  [60.20-77.30] MODIFIED {'speed_ratio': 
+0.8031865009400051}
+  [61.80-78.20] MODIFIED {'speed_ratio': 
+0.7927978016359918}
+  [62.50-79.30] MODIFIED {'speed_ratio': 
+0.8049999999999997}
+  [63.40-81.30] MODIFIED {'speed_ratio': 
+0.8064113667402403}
+  [65.00-82.30] MODIFIED {'speed_ratio': 
+0.7937246216315987}
+  [65.80-82.90] MODIFIED {'speed_ratio': 
+0.8166666666666667}
+  [66.30-84.30] MODIFIED {'speed_ratio': 
+0.7892714620712756}
+  [67.40-85.20] MODIFIED {'speed_ratio': 
+0.7855814500941632}
+  [68.10-86.30] MODIFIED {'speed_ratio': 
+0.8049999999999998, 'loudness_diff': 
+-0.6649309794108546}
+  [69.00-87.30] MODIFIED {'speed_ratio': 
+0.8000000000000002}
+  [69.80-88.30] MODIFIED {'speed_ratio': 
+0.8000000000000002, 'loudness_diff': 
+-0.7417964935302461}
+  [70.60-89.30] MODIFIED {'speed_ratio': 0.8, 
+'loudness_diff': -1.9792591094971261}
+  [71.40-91.30] MODIFIED {'speed_ratio': 
+0.7939238274203607}
+  [73.00-94.80] MODIFIED {'speed_ratio': 
+0.8085829367925287}
+  [75.80-98.30] MODIFIED {'speed_ratio': 
+0.8086294587754247}
+  [78.60-101.30] MODIFIED {'speed_ratio': 
+0.8123143471449638}
+  [81.00-102.30] MODIFIED {'speed_ratio': 
+0.7926974143955281}
+  [81.80-103.90] MODIFIED {'speed_ratio': 
+0.8114799305345823}
+  [83.10-104.90] MODIFIED {'speed_ratio': 
+0.8073050008533876}
+  [83.90-105.90] MODIFIED {'speed_ratio': 
+0.8000000000000003}
+  [84.70-108.20] MODIFIED {'speed_ratio': 
+0.7862121908300097}
+  [86.50-109.20] MODIFIED {'speed_ratio': 
+0.7937069813176014}
+  [87.30-110.20] MODIFIED {'speed_ratio': 0.8}
+  [88.10-111.80] MODIFIED {'speed_ratio': 
+0.8103938714652218}
+  [89.40-113.90] MODIFIED {'speed_ratio': 
+0.8056016455413427, 'loudness_diff': 
+0.08286317189534112}
+  [91.10-114.90] MODIFIED {'speed_ratio': 
+0.7999999999999989}
+  [91.90-116.40] MODIFIED {'speed_ratio': 
+0.7895127519210107}
+  [93.10-117.20] MODIFIED {'speed_ratio': 
+0.7857738095238094}
+  [93.70-117.80] MODIFIED {'speed_ratio': 
+0.8000000000000002}
+  [94.20-119.30] MODIFIED {'speed_ratio': 
+0.8045600000000005}
+  [95.40-121.20] MODIFIED {'speed_ratio': 
+0.787643673870951, 'loudness_diff': 
+-0.44834556579587287}
+  [96.90-122.80] MODIFIED {'speed_ratio': 
+0.804750830564784}
+  [98.20-123.80] MODIFIED {'speed_ratio': 
+0.7926797385620922}
+  [99.00-124.40] MODIFIED {'speed_ratio': 
+0.8166666666666655}
+  [99.50-125.30] MODIFIED {'speed_ratio': 
+0.8124513618677041}
+  [100.20-126.80] MODIFIED {'speed_ratio': 
+0.778988787699964}
+  [101.40-127.70] MODIFIED {'speed_ratio': 
+0.7855279898218842, 'loudness_diff': 
+-1.8395779660639544}
+  [102.10-128.30] MODIFIED {'speed_ratio': 
+0.8249999999999988}
+  [102.60-129.30] MODIFIED {'speed_ratio': 
+0.8055346700083538, 'loudness_diff': 
+-0.5631335122245158}
+  [103.40-132.30] MODIFIED {'speed_ratio': 
+0.80371528672065, 'loudness_diff': 
+-0.9508706438071526}
+  [105.80-133.30] MODIFIED {'speed_ratio': 
+0.8001622060016209}
+  [106.60-134.30] MODIFIED {'speed_ratio': 
+0.8000000000000002}
+  [107.40-136.40] MODIFIED {'speed_ratio': 
+0.8078147225117517}
+  [109.10-137.30] MODIFIED {'speed_ratio': 
+0.8000000000000002}
+  [109.80-137.90] MODIFIED {'speed_ratio': 
+0.8166666666666659}
+  [110.30-139.10] MODIFIED {'speed_ratio': 
+0.7884342929797475}
+  [111.20-143.80] MODIFIED {'speed_ratio': 
+0.7937245393368806}
+  [115.00-144.40] MODIFIED {'speed_ratio': 
+0.8083333333333342}
+  [115.50-146.20] MODIFIED {'speed_ratio': 
+0.8012226337293068}
+  [116.90-148.30] MODIFIED {'speed_ratio': 
+0.800128847395636}
+  [118.60-150.70] MODIFIED {'speed_ratio': 
+0.8009082754124341}
+  [120.50-152.20] MODIFIED {'speed_ratio': 
+0.7939792322370068}
+  [121.70-153.20] MODIFIED {'speed_ratio': 
+0.7812152461833989}
+  [122.50-154.30] MODIFIED {'speed_ratio': 
+0.8161790220820191}
+  [123.40-155.80] MODIFIED {'speed_ratio': 
+0.7987488544337058}
+  [124.60-157.20] MODIFIED {'speed_ratio': 
+0.7887604037267084}
+  [125.70-159.40] MODIFIED {'speed_ratio': 
+0.8145748856271148}
+  [127.50-160.30] MODIFIED {'speed_ratio': 
+0.7555555555555528}
+  [128.20-161.20] MODIFIED {'speed_ratio': 
+0.694444444444443, 'loudness_diff': 
+-3.57976455688558}
+  [128.70-129.50] MODIFIED {'speed_ratio': 
+0.7925976092191246, 'loudness_diff': 
+-0.8293180465699125}
+
+Comparing: example_mp3_44100hz_256kbs.mp3 vs 
+example_mp3_speed_0.8x_trim_5s_20s.mp3
+Segments: 133 (Match: 17, Diff: 116)
+  [0.00-2.80] DELETE {}
+  [3.00-3.30] DELETE {}
+  [3.40-3.50] DELETE {}
+  [3.50-4.10] MODIFIED {'speed_ratio': 
+2.485449735449736}
+  [4.10-6.30] MODIFIED {'speed_ratio': 
+1.7823666232757138, 'loudness_diff': 
+-0.09763259887695147}
+  [6.30-6.40] DELETE {}
+  [6.40-6.50] MODIFIED {'loudness_diff': 
+-5.229778289794922}
+  [6.50-6.70] DELETE {}
+  [6.70-6.80] MODIFIED {'loudness_diff': 
+-3.594205856323242}
+  [6.80-9.80] DELETE {}
+  [9.80-10.00] MODIFIED {'loudness_diff': 
+3.6017932891845703}
+  [10.00-10.70] DELETE {}
+  [10.70-10.90] MODIFIED {'speed_ratio': 
+3.3333333333333335}
+  [10.90-11.00] DELETE {}
+  [11.00-11.20] MODIFIED {'loudness_diff': 
+2.177912712097168}
+  [11.20-12.00] MODIFIED {'speed_ratio': 
+2.625992063492064}
+  [12.00-14.10] MODIFIED {'speed_ratio': 
+2.1158524015666873, 'loudness_diff': 
+1.0610540563409943}
+  [14.10-14.40] DELETE {}
+  [14.60-17.30] DELETE {}
+  [17.30-17.50] MODIFIED {'speed_ratio': 
+3.0952380952380913}
+  [17.50-19.00] MODIFIED {'speed_ratio': 
+2.5793650793650795}
+  [19.00-20.50] DELETE {}
+  [20.60-22.50] DELETE {}
+  [22.60-23.90] DELETE {}
+  [23.90-24.00] MODIFIED {'loudness_diff': 
+2.3358612060546875}
+  [24.00-24.50] DELETE {}
+  [24.50-25.50] MODIFIED {'speed_ratio': 
+3.3333333333333335}
+  [25.50-27.00] DELETE {}
+  [27.00-27.90] MODIFIED {'loudness_diff': 
+3.6803550720214844}
+  [27.90-29.00] MODIFIED {'speed_ratio': 
+1.5532346441437355}
+  [29.00-30.00] MODIFIED {'speed_ratio': 
+1.7322455322455326}
+  [30.00-31.20] MODIFIED {'speed_ratio': 
+2.688492063492063, 'loudness_diff': 
+-1.0990311758858797}
+  [31.20-31.30] DELETE {}
+  [31.60-32.60] DELETE {}
+  [32.60-32.70] MODIFIED {'loudness_diff': 
+2.7260284423828125}
+  [32.70-33.80] DELETE {}
+  [33.80-34.00] MODIFIED {'loudness_diff': 
+5.293910026550293}
+  [34.00-34.50] DELETE {}
+  [34.50-35.00] MODIFIED {'speed_ratio': 
+2.8809523809523814}
+  [35.00-35.80] MODIFIED {'speed_ratio': 
+3.3333333333333335}
+  [35.80-37.10] DELETE {}
+  [37.10-37.20] MODIFIED {'loudness_diff': 
+-8.103399276733398}
+  [37.20-39.80] DELETE {}
+  [39.80-39.90] MODIFIED {'loudness_diff': 
+-2.269937515258789}
+  [39.90-40.80] DELETE {}
+  [40.80-40.90] MODIFIED {'loudness_diff': 
+-3.1814842224121094}
+  [40.90-41.00] DELETE {}
+  [41.20-44.40] DELETE {}
+  [44.40-45.10] MODIFIED {'speed_ratio': 
+2.797052154195011}
+  [45.10-45.60] MODIFIED {'speed_ratio': 
+1.6237096237096231}
+  [45.60-47.80] MODIFIED {'speed_ratio': 
+1.6832384786930212}
+  [47.80-51.30] DELETE {}
+  [51.30-51.60] MODIFIED {'speed_ratio': 
+3.3333333333333335}
+  [51.60-52.60] MODIFIED {'speed_ratio': 
+2.952380952380954}
+  [52.60-53.80] DELETE {}
+  [53.80-53.90] MODIFIED {'loudness_diff': 
+5.925373077392578}
+  [53.90-56.10] DELETE {}
+  [56.10-57.70] MODIFIED {'speed_ratio': 
+3.0307539682539693}
+  [57.70-57.90] DELETE {}
+  [58.20-59.40] DELETE {}
+  [59.40-59.50] MODIFIED {'loudness_diff': 
+-4.337846755981445}
+  [59.50-60.80] DELETE {}
+  [60.80-61.00] MODIFIED {'loudness_diff': 
+-4.806317329406738}
+  [61.00-61.30] DELETE {}
+  [61.30-61.60] MODIFIED {'loudness_diff': 
+-5.184443791707357}
+  [61.60-63.50] DELETE {}
+  [63.50-64.20] MODIFIED {'loudness_diff': 
+-15.641006469726562}
+  [64.20-65.70] MODIFIED {'speed_ratio': 
+2.338335738335743}
+  [65.70-69.30] DELETE {}
+  [69.30-69.50] MODIFIED {'loudness_diff': 
+-13.58350753784163}
+  [69.50-71.90] DELETE {}
+  [72.00-73.30] DELETE {}
+  [73.30-73.40] MODIFIED {'loudness_diff': 
+3.3124046325683594}
+  [73.40-75.00] DELETE {}
+  [75.20-75.40] DELETE {}
+  [75.50-79.30] DELETE {}
+  [79.30-79.40] MODIFIED {'loudness_diff': 
+8.728805541992188}
+  [79.40-80.00] DELETE {}
+  [80.00-80.10] MODIFIED {'loudness_diff': 
+3.475341796875}
+  [80.10-82.60] DELETE {}
+  [82.60-82.80] MODIFIED {'loudness_diff': 
+-5.3461408615112695}
+  [82.80-83.00] DELETE {}
+  [83.00-83.10] MODIFIED {'loudness_diff': 
+5.993864059448242}
+  [83.10-84.50] DELETE {}
+  [84.50-84.70] MODIFIED {'speed_ratio': 
+3.3333333333333335}
+  [84.70-86.10] MODIFIED {'speed_ratio': 
+2.8911564625850326}
+  [86.10-88.70] DELETE {}
+  [88.80-89.90] DELETE {}
+  [89.90-90.00] MODIFIED {'loudness_diff': 
+6.383510589599609}
+  [90.00-96.30] DELETE {}
+  [96.40-96.60] DELETE {}
+  [96.80-98.30] DELETE {}
+  [98.30-98.50] MODIFIED {'loudness_diff': 
+5.990688323974444}
+  [98.50-98.80] DELETE {}
+  [98.80-98.90] MODIFIED {'loudness_diff': 
+4.101652145385742}
+  [98.90-105.10] DELETE {}
+  [105.20-105.80] DELETE {}
+  [105.80-106.20] MODIFIED {'speed_ratio': 
+3.3333333333333335}
+  [106.20-106.30] DELETE {}
+  [106.50-106.70] DELETE {}
+  [106.90-107.10] DELETE {}
+  [107.10-107.80] MODIFIED {'speed_ratio': 
+3.0782312925170054}
+  [107.80-107.90] DELETE {}
+  [107.90-108.30] MODIFIED {'loudness_diff': 
+-5.288018226623535}
+  [108.30-109.80] DELETE {}
+  [109.80-109.90] MODIFIED {'loudness_diff': 
+-7.630685806274414}
+  [109.90-113.20] DELETE {}
+  [113.20-113.30] MODIFIED {'loudness_diff': 
+6.297430038452148}
+  [113.30-113.80] DELETE {}
+  [113.80-113.90] MODIFIED {'loudness_diff': 
+5.237335205078125}
+  [113.90-115.70] DELETE {}
+  [115.70-115.80] MODIFIED {'loudness_diff': 
+3.02490234375}
+  [115.80-118.70] DELETE {}
+  [118.70-119.10] MODIFIED {'speed_ratio': 
+2.976190476190472}
+  [119.10-120.40] MODIFIED {'speed_ratio': 
+2.6739926739926756}
+  [120.40-130.09] DELETE {}
+
+Comparing: example_mp3_44100hz_256kbs.mp3 vs 
+example_mp3_trim_precise_10s_30s.mp3
+Segments: 7 (Match: 3, Diff: 4)
+  [0.00-9.70] DELETE {}
+  [9.70-10.90] MODIFIED {'speed_ratio': 
+1.927031982179042}
+  [39.30-40.50] MODIFIED {'speed_ratio': 
+1.92703198217904}
+  [40.50-130.09] DELETE {}

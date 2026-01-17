@@ -1,0 +1,24 @@
+[project]
+name = "audiff"
+version = "0.1.0"
+description = "A fine-grained audio comparison tool"
+authors = [
+    {name = "Your Name", email = "you@example.com"},
+]
+dependencies = [
+    "librosa>=0.10.0",
+    "numpy",
+    "scipy",
+    "rich",
+    "typer",
+    "soundfile",
+    "fastdtw"
+]
+requires-python = ">=3.9"
+
+[project.scripts]
+audiff = "audiff.cli:app"
+
+[build-system]
+requires = ["flit_core >=3.2,<4"]
+build-backend = "flit_core.buildapi"
